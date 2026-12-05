@@ -3,7 +3,7 @@ module badgerd.nl/tools/logogen
 go 1.26.9
 
 require (
-	github.com/srwiley/oksvg v0.0.0-20261204053036-e6ca1013a512
+	github.com/srwiley/oksvg v0.0.0-20261205032132-34f653cf59c4
 	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592
 	golang.org/x/image v0.48.0
 )
